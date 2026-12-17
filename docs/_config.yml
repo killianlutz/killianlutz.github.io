@@ -19,11 +19,11 @@
 # in the templates via {{ site.myvariable }}.
 
 name: Killian Lutz 
-author: INRIA Grand Est - Macaron
+author: Inria Paris - Megavolt
 title: Killian Lutz
 email: killian.lutz[at]math.cnrs.fr
 description: >- # this means to ignore newlines until "baseurl:"
-  Quantum Control
+  applied mathematics
 theme: jekyll-theme-cayman
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com

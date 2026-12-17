@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Gallery
+title: gallery
 permalink: /gallery
 ---
 
