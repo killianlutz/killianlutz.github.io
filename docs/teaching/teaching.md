@@ -4,7 +4,7 @@ title: teaching
 permalink: /teaching
 ---
 
-### <span style="color:#e67e22"> University of Strasbourg (2023 - 2026) </span>
+### <span style="color:#e67e22"> 2023 - 2026 | University of Strasbourg </span>
 
 #### Master 2, scientific computing (agrégation)
   - 3 years, 32 hours per year. [Instructor](https://navoret.pages.math.unistra.fr/) L. Navoret.
