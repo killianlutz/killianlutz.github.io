@@ -3,7 +3,7 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 ---
 
-Postdoc at Inria Paris, hosted by the Laboratoire Jacques Louis Lions
+Postdoc at Inria Paris, hosted by the Laboratoire Jacques-Louis Lions
 
 <div align="center">
     <video 
