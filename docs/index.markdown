@@ -3,8 +3,7 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 ---
 
-Postdoc at Inria Paris <br>
-PhD in applied mathematics
+Postdoc at Inria Paris, hosted by the Laboratoire Jacques Louis Lions
 
 <div align="center">
     <video 
@@ -18,8 +17,9 @@ PhD in applied mathematics
 </div>
 
 # <span style="color:#e67e22"> Contact </span>
-Laboratoire Jacques Louis Lions, Paris <br>
-Office ...
+Laboratoire Jacques-Louis Lions <br> 
+BC 187, 4 place Jussieu <br>
+75252 PARIS CEDEX 05
 <!-- Institut de Recherche Mathématique Avancée <br>
 7 Rue René Descartes <br>
 67000 Strasbourg, France <br>
